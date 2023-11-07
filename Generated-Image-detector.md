@@ -1,1 +1,1 @@
-* 
+* [Generated image detection](https://github.com/Kitware/generated-image-detection)
