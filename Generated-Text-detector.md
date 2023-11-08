@@ -4,3 +4,7 @@
 * [GPTZero](https://gptzero.me)
 * [Originality.ai](https://originality.ai/)
 * [Sapling.ai - API & SDK](https://sapling.ai/docs/api/detector)
+
+some more: 
+* [copyleaks](https://copyleaks.com/de/)
+* [writer](https://writer.com/ai-content-detector/)
