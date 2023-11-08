@@ -7,4 +7,4 @@
 
 There are a lot more, but most of them are behind a paywall
 
-[sourcec](https://zapier.com/blog/ai-text-generator/)
+[source](https://zapier.com/blog/ai-text-generator/)
