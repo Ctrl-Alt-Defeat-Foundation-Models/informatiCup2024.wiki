@@ -13,8 +13,6 @@
 ; 30 day free trial
 * [AI-Writing-Detection](https://github.com/Nygosaki/AI-Writing-Detection)
 ; parse input into 9 different detection tools; free
-
-some more: 
 * ~~[copyleaks](https://copyleaks.com/de/)~~
 ; only free demo
 * ~~[writer](https://writer.com/ai-content-detector/)~~
