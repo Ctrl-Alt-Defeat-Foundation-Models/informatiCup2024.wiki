@@ -1,4 +1,5 @@
 * [TypeTruth](https://github.com/bhaskatripathi/TypeTruth)
+; free Bearer Key but page not found
 * [detecting-fake-text](https://github.com/HendrikStrobelt/detecting-fake-text)
 ; free; for GPT-2
 * [roberta-base-openai-detector](https://huggingface.co/roberta-base-openai-detector)
