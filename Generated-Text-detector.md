@@ -3,8 +3,9 @@
 * [roberta-base-openai-detector](https://huggingface.co/roberta-base-openai-detector)
 * [GPTZero](https://gptzero.me)
 ; [python wrapper](https://github.com/Haste171/gptzero)
-; nicht sicher ob api key gratis 
-* [Originality.ai](https://originality.ai/)
+; cheapest api key plan 50$
+* [Originality.ai](https://originality.ai/) 
+; no free version
 * [Sapling.ai - API & SDK](https://sapling.ai/docs/api/detector)
 
 some more: 
