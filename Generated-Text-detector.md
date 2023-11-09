@@ -11,6 +11,8 @@
 ; no free version
 * [Sapling.ai - API & SDK](https://sapling.ai/docs/api/detector)
 ; 30 day free trial
+* [AI-Writing-Detection](https://github.com/Nygosaki/AI-Writing-Detection)
+; parse input into 9 different detection tools; free
 
 some more: 
 * [copyleaks](https://copyleaks.com/de/)
