@@ -7,6 +7,7 @@
 * [Originality.ai](https://originality.ai/) 
 ; no free version
 * [Sapling.ai - API & SDK](https://sapling.ai/docs/api/detector)
+; 30 day free trial
 
 some more: 
 * [copyleaks](https://copyleaks.com/de/)
