@@ -1,7 +1,8 @@
 * [TypeTruth](https://github.com/bhaskatripathi/TypeTruth)
 * [detecting-fake-text](https://github.com/HendrikStrobelt/detecting-fake-text)
+; free; for GPT-2
 * [roberta-base-openai-detector](https://huggingface.co/roberta-base-openai-detector)
-; free
+; free; for GPT-2
 * [GPTZero](https://gptzero.me)
 ; [python wrapper](https://github.com/Haste171/gptzero)
 ; cheapest api key plan 50$
