@@ -18,3 +18,4 @@ some more:
 * [copyleaks](https://copyleaks.com/de/)
 ; only free demo
 * [writer](https://writer.com/ai-content-detector/)
+; API key costs
