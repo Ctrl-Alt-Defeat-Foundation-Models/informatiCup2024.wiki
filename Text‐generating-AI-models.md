@@ -1,10 +1,8 @@
-* [WriteSonic](https://writesonic.com/) (Model: GPT)
-* [Copy.ai](https://www.copy.ai/) (Model: GPT)
-* [Rytr](https://rytr.me/) (Model: GPT)
-* [Storylab.ai](https://storylab.ai/) (Model: GPT)
-* [Wordtune](https://www.wordtune.com/) (Model: Custom model)
-* [GrammarlyGO](https://www.grammarly.com/ai) (Model: GPT)
+* [Bloom](https://huggingface.co/bigscience/bloom) (Model: Transformer-based Language Model)
+* [Starcoder](https://huggingface.co/bigcode/starcoder) (Model: GPT-2 model with multi-query attention and Fill-in-the-Middle objective)
+* [GPT2](https://huggingface.co/gpt2) (Model: GPT2)
+* [Falcon-7B-Instruct](https://huggingface.co/tiiuae/falcon-7b-instruct) (Model: Causal decoder-only)
+* [Openchat](https://huggingface.co/openchat/openchat_3.5) (Model: 7B)
+* [Llama-2-7b-chat-hf](https://huggingface.co/meta-llama/Llama-2-7b-chat-hf) (Model: 7B)
 
-There are a lot more, but most of them are behind a paywall
-
-[source](https://zapier.com/blog/ai-text-generator/)
+[source](https://huggingface.co/models?pipeline_tag=text-generation&sort=trending)
