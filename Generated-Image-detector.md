@@ -1,1 +1,6 @@
 * [Generated image detection](https://github.com/Kitware/generated-image-detection)
+* [Detecting-Generated-Images-by-Real-Images ](https://github.com/Tangsenghenshou/Detecting-Generated-Images-by-Real-Images)
+* [CNNDetection](https://github.com/peterwang512/CNNDetection)
+* [stylegan3-detector](https://github.com/NVlabs/stylegan3-detector)
+* [DMimageDetection](https://github.com/grip-unina/DMimageDetection)
+* [deepfake-image-detection](https://github.com/vidhig/deepfake-image-detection)
