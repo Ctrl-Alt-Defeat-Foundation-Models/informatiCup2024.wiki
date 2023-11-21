@@ -4,3 +4,5 @@
 * [stylegan3-detector](https://github.com/NVlabs/stylegan3-detector)
 * [DMimageDetection](https://github.com/grip-unina/DMimageDetection)
 * [deepfake-image-detection](https://github.com/vidhig/deepfake-image-detection)
+* [GANimageDetection](https://github.com/grip-unina/GANimageDetection)
+* [GAN-image-detection](https://github.com/polimi-ispl/GAN-image-detection)
