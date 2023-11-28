@@ -6,4 +6,4 @@
 * [deepfake-image-detection](https://github.com/vidhig/deepfake-image-detection)
 * [GANimageDetection](https://github.com/grip-unina/GANimageDetection)
 * [GAN-image-detection](https://github.com/polimi-ispl/GAN-image-detection)
-* [fakeimagedetection](https://huggingface.co/kampkelly/fakeimagedetection)
+* [fakeimagedetection](https://huggingface.co/kampkelly/fakeimagedetection) (Issue: The model is almost not documented)
