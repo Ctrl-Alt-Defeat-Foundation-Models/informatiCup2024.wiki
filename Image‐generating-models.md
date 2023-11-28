@@ -6,5 +6,6 @@
 * [Openjourney](https://huggingface.co/prompthero/openjourney)
 * [GauGAN](https://huggingface.co/keras-io/GauGAN-Image-generation) (Created by NVIDIA)
 * [CLIP](https://github.com/openai/CLIP/tree/main) (by OpenAI)
+* [Collection of Generators by GenImage](https://github.com/GenImage-Dataset/GenImage#generators)
 
-[source](https://aibusiness.com/nlp/the-essential-list-ai-image-generation-models-and-tools)
+* [source](https://aibusiness.com/nlp/the-essential-list-ai-image-generation-models-and-tools)
