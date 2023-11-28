@@ -8,3 +8,5 @@
 * [GAN-image-detection](https://github.com/polimi-ispl/GAN-image-detection)
 * [fakeimagedetection](https://huggingface.co/kampkelly/fakeimagedetection) (Issue: The model is almost not documented)
 * [GenImage collection of used detectors](https://github.com/GenImage-Dataset/GenImage#detection-methods)
+* [fake-or-real-image-detector](https://huggingface.co/brandit/fake-or-real-image-detector)
+* [AI-image-detector](https://huggingface.co/umm-maybe/AI-image-detector)
