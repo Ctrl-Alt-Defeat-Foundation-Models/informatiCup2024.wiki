@@ -10,3 +10,4 @@
 * [GenImage collection of used detectors](https://github.com/GenImage-Dataset/GenImage#detection-methods)
 * [fake-or-real-image-detector](https://huggingface.co/brandit/fake-or-real-image-detector)
 * [AI-image-detector](https://huggingface.co/umm-maybe/AI-image-detector)
+* [Sentry](https://github.com/Inf-imagine/Sentry)
