@@ -17,3 +17,4 @@
 ; only free demo
 * ~~[writer](https://writer.com/ai-content-detector/)~~
 ; API key costs
+* [Can AI-Generated Text be Reliably Detected?](https://github.com/vinusankars/Reliability-of-AI-text-detectors)
