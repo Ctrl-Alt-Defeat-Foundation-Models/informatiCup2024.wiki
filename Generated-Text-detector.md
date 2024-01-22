@@ -18,3 +18,4 @@
 * ~~[writer](https://writer.com/ai-content-detector/)~~
 ; API key costs
 * [Can AI-Generated Text be Reliably Detected?](https://github.com/vinusankars/Reliability-of-AI-text-detectors)
+* [Grover — A State-of-the-Art Defense against Neural Fake News](https://grover.allenai.org/detect)
